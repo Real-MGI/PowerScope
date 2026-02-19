@@ -1,0 +1,5 @@
+<resources>
+<style name="Theme.BatteryStatsParser" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="colorPrimary">#6200EE</item>
+</style>
+</resources>

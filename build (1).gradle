@@ -1,0 +1,6 @@
+<resources>
+<string name="app_name">BatteryStatsParser</string>
+<string name="scan">Scan now</string>
+<string name="reset_stats">Reset stats</string>
+<string name="no_root">No root access</string>
+</resources>
